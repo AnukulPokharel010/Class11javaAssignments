@@ -33,5 +33,6 @@ public class program6 {
         } else {
             System.out.println("Invalid marks!");
         }
+    sc.close();
     }
 }

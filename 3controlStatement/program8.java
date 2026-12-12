@@ -32,5 +32,6 @@ public class program8 {
              System.out.println("Electricity Bill= Rs. "+((20*5)+(30*7)+(50*10)+((units-100)*12)));
 
         }
+     sc.close();
     }
 }

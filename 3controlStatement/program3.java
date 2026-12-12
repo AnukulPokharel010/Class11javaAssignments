@@ -13,5 +13,6 @@ public class program3 {
         } else {
             System.out.println("You are not eligible to vote");
         }
+     sc.close();
     }
 }

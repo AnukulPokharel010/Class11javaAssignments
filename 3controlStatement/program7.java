@@ -17,5 +17,6 @@ public class program7 {
         } else {
             System.out.println(c+ " is largest number among "+a +" and "+b);
         }
+     sc.close();
     }
 }

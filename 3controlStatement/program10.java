@@ -48,6 +48,6 @@ public class program10 {
         } else {
             System.out.println("Special character");
         }
-
+ sc.close();
     }
 }

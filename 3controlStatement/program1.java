@@ -12,5 +12,6 @@ public class program1{
         } else {
             System.out.println("Odd number");
         }
+     sc.close();
     }
 }

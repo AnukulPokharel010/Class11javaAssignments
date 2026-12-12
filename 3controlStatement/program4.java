@@ -14,5 +14,6 @@ public class program4 {
         } else {
             System.out.println(b+" is greater than "+a);
         }
+     sc.close();
     }
 }

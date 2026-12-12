@@ -13,6 +13,6 @@ public class program5 {
         } else {
             System.out.println("FAIL");
         }
-
+ sc.close();
     }
 }

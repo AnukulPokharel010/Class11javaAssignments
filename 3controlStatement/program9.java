@@ -27,6 +27,6 @@ public class program9 {
         } else {
             System.out.println("Invalid Day number !!");
         }
-
+ sc.close();
     }
 }

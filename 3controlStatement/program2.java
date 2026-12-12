@@ -13,6 +13,6 @@ public class program2 {
         } else {
             System.out.println("Negative number");
         }
-
+ sc.close();
     }
 }
