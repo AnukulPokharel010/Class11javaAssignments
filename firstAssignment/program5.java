@@ -10,5 +10,6 @@ public class program5 {
         c=sc.nextInt();
 
         System.out.println("Average of the give numbers is :"+((a+b+c)/3));
+         sc.close();
     }
 }

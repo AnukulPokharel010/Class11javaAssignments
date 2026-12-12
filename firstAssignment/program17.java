@@ -15,6 +15,7 @@ public class program17 {
 
     SI=(p*t*r)/100;
     System.out.println("Simple Interest is:RS. "+SI);
+   sc.close();
   }
   
 }

@@ -8,6 +8,6 @@ public class program12{
         n=sc.nextInt();
         System.out.println((n>=10 && n<=100?"It lies between 10 and 100":"It doesn't lie` between 10 and 100"));
 
-
+ sc.close();
     }
 }

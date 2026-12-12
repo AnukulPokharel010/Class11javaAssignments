@@ -8,5 +8,6 @@ public class program11 {
         y=sc.nextInt();
 
         System.out.println("You are "+((y>=18 && y<130)?"eligible to vote":(y>=130?"eligible to vote (Assuming you are human)":"not eligible")));
+     sc.close();
     }
 }

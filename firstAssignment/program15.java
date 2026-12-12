@@ -15,6 +15,6 @@ public class program15 {
 
         System.out.println("Total marks of the Subjects:"+T);
         System.out.println("Percentage fo the Subjects: "+P+"%");
-
+ sc.close();
     }
 }

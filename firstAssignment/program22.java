@@ -8,7 +8,7 @@ public class program22{
     y=sc.nextInt();
 
     System.out.println((((y%4==0 && y%100!=0)||(y%400==0))?"It is Leap Year":"It is not leap year"));
-
+ sc.close();
   }
   
 }

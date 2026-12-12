@@ -9,7 +9,7 @@ public class program18{
 
     System.out.println("Square of the number="+(Math.pow(n,2)));
     System.out.println("Cube of the number="+(Math.pow(n,3)));
-
+ sc.close();
   }
   
 }

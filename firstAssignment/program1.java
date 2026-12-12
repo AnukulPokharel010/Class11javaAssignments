@@ -31,5 +31,6 @@ public class program1{
          // }
          
          //Syntax of ternary: (condition)?True:False
+         sc.close();
     }
 }

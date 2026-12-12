@@ -17,5 +17,6 @@ public class program3 {
 
         System.out.println("Area of rectangle="+A);
         System.out.println("Perimeter of rectangle="+P);
+         sc.close();
     }
 }

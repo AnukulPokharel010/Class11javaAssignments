@@ -11,7 +11,7 @@ public class program23{
     
     F=p-((p/100)*d);
     System.out.println("Final price after discount:"+F);
-
+ sc.close();
   }
   
 }

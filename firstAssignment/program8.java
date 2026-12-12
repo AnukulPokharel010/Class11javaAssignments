@@ -9,5 +9,6 @@ public class program8 {
         n=sc.nextInt();
 
         System.out.println((n%2==0?"Even Number":"Odd Number"));
+         sc.close();
     }    
 }

@@ -13,6 +13,7 @@ public class program4 {
         System.out.println("Area of the circle: "+String.format("%.4f", A));
         System.out.println((String.format("Circumference of the Circle:%.4f", C)));
         //String.format is for formatting it to 4 decimal places.
+         sc.close();
     }
 }
 

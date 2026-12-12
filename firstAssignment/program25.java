@@ -10,6 +10,7 @@ public class program25{
     q=sc.nextDouble();
     T=q*p;
     System.out.println("Total cost of the item:"+T);
+   sc.close();
   }
   
 }

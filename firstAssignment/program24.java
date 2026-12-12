@@ -18,6 +18,7 @@ public class program24{
     total=afterAllowance-((afterAllowance/100)*tax);
 
     System.out.println("Final salary:"+total);
+   sc.close();
   }
   
 }

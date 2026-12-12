@@ -9,5 +9,6 @@ public class program9 {
         n=sc.nextInt();
 
         System.out.println((n>0?"Positive Number":(n<0?"Negative number":"It is zero")));
+         sc.close();
     }
 }

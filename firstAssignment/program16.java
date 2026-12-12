@@ -13,6 +13,7 @@ public class program16{
     // celsius=5/9*(f-32)
 
     System.out.println("Into fahrenheit: "+fahrenheit);
+   sc.close();
   }
   
 }

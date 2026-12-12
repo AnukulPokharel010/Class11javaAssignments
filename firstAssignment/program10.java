@@ -9,6 +9,6 @@ public class program10 {
         b=sc.nextInt();
 
         System.out.println((a>b?"First number is Greater":"Second number is Greater"));
-
+ sc.close();
     }
 }

@@ -8,5 +8,6 @@ public class program13{
         marks=sc.nextInt();
         
         System.out.println((marks>=40 && marks<=100?"Passed!":(marks>100)?"Invalid marks":"Failed"));
+     sc.close();
     }
 }

@@ -11,5 +11,6 @@ public class program2 {
         System.out.println((b==0?"ERROR!... Denominator can't be 0":("Remainder of first number divided by second is="+(a%b))));
         
         //Syntax of ternary: (condition)?True:False
+         sc.close();
     }
 }

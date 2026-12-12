@@ -20,5 +20,6 @@ public class program6 {
         System.out.println("Result after swapping:");
         System.out.println("a="+a);
         System.out.println("b="+b);
+         sc.close();
     }
 }

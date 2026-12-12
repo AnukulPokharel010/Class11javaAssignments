@@ -20,6 +20,6 @@ public class program14{
         System.out.println("a/=b:"+a);
         a%=b;   //a=10%20   a=10
         System.out.println("a%=b:"+a);
-
+ sc.close();
     }
 }

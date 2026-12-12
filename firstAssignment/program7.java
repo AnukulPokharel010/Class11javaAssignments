@@ -31,7 +31,7 @@ public class program7{
    */
 
 System.out.println("After Swapping: a= "+a+", b= "+b);
-
+ sc.close();
   }
   
 }
