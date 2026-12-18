@@ -24,7 +24,7 @@ public class program7 {
                  we could have used == here but we didn't cause it compares the reference of the string and not the value of the string. 
                  So we used equals() method to compare the value of the string.
                  those reference and value is different thing, cause in java two different string objects (objects here are actual
-                objects in memory which are disguised as variables and hold value of the string) can have same value but different reference. 
+                objects in memory which are disguised as variables and hold value of the string) can have same value but different reference and vice versa. 
                  So we used equals() method to compare the value of the string.
                  */
                 System.out.println("Element found at index: " + i +" at number "+(i+1));
